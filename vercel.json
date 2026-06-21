@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://wizardly-wright-mtckpncxk.liara.run/$1"
+    }
+  ]
+}
